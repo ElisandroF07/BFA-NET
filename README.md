@@ -10,7 +10,7 @@ BFA_NET is a robust Internet Banking solution, developed with modern technologie
 
 - **Secure Authentication:** Use advanced authentication to ensure user security.
 - **Clean and Intuitive Visual:** Modern and easy-to-use user interface.
-- **Complete Banking Operations:** Perform various banking operations directly from the browser.
+- **Complete Banking Operations:** Perform various banking operations directly from the browser. 
 
 ## How to use
 
