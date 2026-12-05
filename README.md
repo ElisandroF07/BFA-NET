@@ -1,3 +1,5 @@
+> **School project.** Built as my final high school project, using BFA as a case study. It is not affiliated with, endorsed by or connected to Banco de Fomento Angola, and must not be used with real banking data.
+
 # BFA_NET - Internet Banking Web Platform
 
 Welcome to the official BFA_NET repository! This is an Internet Banking web platform based on Next.js and TypeScript. Here you will find all the information you need to start working with our project.
